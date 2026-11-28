@@ -1,4 +1,3 @@
-from unicodedata import category
 import cv2
 import mediapipe as mp
 import time
@@ -34,7 +33,7 @@ def main():
         clasf.fit(X,y)
 
         last_strum = 0
-        cool_down = 1
+        cool_down = 0.7
 
         while True:
             success, frame = cap.read()
