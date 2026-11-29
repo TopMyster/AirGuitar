@@ -1,6 +1,6 @@
 # AirGuitar
 
-<i>A guitar that you can play in the air.<\i>
+<i>A guitar that you can play in the air.</i>
 
 AirGuitar uses a live video feed and machine learning to track hand landmarks and fingertip positions to classify guitar chords and trigger chord playback through the collected training data in `chords.csv`.
 
